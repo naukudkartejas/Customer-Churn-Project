@@ -18,4 +18,4 @@ def clean_data(df: pd.DataFrame) -> pd.DataFrame:
 
 def save_processed_data(df: pd.DataFrame, path: str):
     df.to_csv(path, index=False)
-    print(f"✅ Processed data saved at {path}")
+    print(f" Processed data saved at {path}")

@@ -15,7 +15,7 @@ def evaluate():
 
     y_pred = model.predict(X)
 
-    print("✅ Model Evaluation")
+    print("Model Evaluation")
     print("Accuracy:", accuracy_score(y, y_pred))
     print("Confusion Matrix:\n", confusion_matrix(y, y_pred))
     print("Classification Report:\n", classification_report(y, y_pred))
