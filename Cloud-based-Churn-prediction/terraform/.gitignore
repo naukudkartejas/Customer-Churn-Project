@@ -1,0 +1,30 @@
+# Terraform files to ignore
+# -------------------------
+# The state file tracks the deployed infrastructure and can contain secrets.
+*.tfstate
+*.tfstate.backup
+
+# The temporary directory where Terraform stores provider plugins and modules.
+.terraform/
+
+# The lock file can be committed but is often ignored to avoid merge conflicts
+# in larger teams, especially if you manage providers differently.
+.terraform.lock.hcl
+
+
+# Python and Lambda-specific files to ignore
+# ------------------------------------------
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# Local Python virtual environment directory
+venv/
+
+# The generated Lambda deployment package
+lambda_function_payload.zip
+
+# The trained model and processed data files.
+# We're treating these as source data you don't need to version.
+*.pkl
+*.csv
